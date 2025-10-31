@@ -1,0 +1,10 @@
+
+.hunters-container { padding: 10px 0; }
+.hunters-title { margin: 6px 0; }
+.hunters-subtitle { color: var(--muted); margin: 0 0 12px; }
+.hunters-search { display: flex; gap: 10px; margin: 10px 0 16px; }
+.hunters-input { flex: 1; }
+.hunters-btn { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+.hunters-error { color: #fca5a5; margin: 8px 0; }
+.hunter-card { background: linear-gradient(180deg, var(--panel), var(--card)); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+.hunter-img { width: 120px; border-radius: 10px; }

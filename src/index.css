@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: 'Cinzel', 'Trajan Pro', serif;
+  background: radial-gradient(circle at top, #1a1c1a, #0d0e0d);
+  color: #e0d8b0;
+  min-height: 100vh;
+  background-image: url("https://images.alphacoders.com/102/1028071.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+code {
+  font-family: 'Courier New', monospace;
+  color: #c4b67c;
+}
