@@ -44,12 +44,32 @@ export async function lookupRandom(resource) {
 	}
 }
 
+// ======== Monster To Hunt operations ========
+
+export async function getMonstersToHunt() {
+	const { data } = await api.get("/monsterToHunt");
+	return data;
+}
+
+export async function addMonsterToHunt(monsterData) {
+	const { data } = await api.post("/monsterToHunt", monsterData);
+	return data;
+}
+
+export async function deleteMonsterToHunt(id) {
+	const { data } = await api.delete(`/monsterToHunt/${id}`);
+	return data;
+}
+
 export default {
 	listByFirstLetter,
 	searchByName,
 	lookupById,
 	lookupFullDetailsById,
 	lookupRandom,
+	getMonstersToHunt,
+	addMonsterToHunt,
+	deleteMonsterToHunt,
 };
 
 

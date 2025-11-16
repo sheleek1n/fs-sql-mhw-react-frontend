@@ -8,6 +8,7 @@ export default function Navbar() {
         <nav className="nav-links">
           <NavLink to="/" className="nav-link">Home</NavLink>
           <NavLink to="/monsters" className="nav-link">Monsters</NavLink>
+          <NavLink to="/monster-to-hunt" className="nav-link">Monster to Hunt</NavLink>
           <NavLink to="/weapons" className="nav-link">Weapons</NavLink>
           <NavLink to="/locations" className="nav-link">Locations</NavLink>
         </nav>
